@@ -6,4 +6,4 @@ Diseño guiado por el dominio engloba un lenguaje común, técnicas y patrones a
 Entre todos los aspectos que caracterizan DDD se han considerado dos en particular:
  - arquitectura de cuatro capas,
  - lenguaje omnipresente (“ubiquitous”).
-Este enfoque fue introducido por Eric Evans, en su libro [Domain-Driven	Design	](https://www.domainlanguage.com/wp-content/uploads/2020/08/DDD-Reference-version-2015-03.pdf?fbclid=IwAR30JaQpXxKw36gY5xPaWbBA6JkNC1dYiM6405K914AfeqUV1TJGH51aQsk) encontraremos toda información sobre este tema.
+> Este enfoque fue introducido por Eric Evans, en su libro [Domain-Driven	Design	](https://www.domainlanguage.com/wp-content/uploads/2020/08/DDD-Reference-version-2015-03.pdf?fbclid=IwAR30JaQpXxKw36gY5xPaWbBA6JkNC1dYiM6405K914AfeqUV1TJGH51aQsk) encontraremos toda información sobre este tema.
