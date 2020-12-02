@@ -1,6 +1,6 @@
-**Entities**
+## **Entities**
 Son objetos que tienen identidad propia en el sistema y donde sus atributos o propiedades no identifican quién es. Un ejemplo es cuando un usuario se identifica por un código único.
-**Value Objects**
+### **Value Objects**
 Son objetos que no pueden ser cambiados o alterados .
 Servicios de dominio
 Son todos aquellos comportamientos que debemos tener en nuestra aplicación en si son operaciones, funciones, métodos. 
