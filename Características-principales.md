@@ -1,4 +1,4 @@
-## **Arquitectura de cuatro capas  **
+## **Arquitectura de cuatro capas.**
 Aun cuando Eric Evans no establece una arquitectura definida, sin embargo enuncia lineamientos de diseño propiciando la separación de capas.
 El objetivo principal de DDD es aislar el dominio del resto de la aplicación. La separación de la capa de dominio de las capas infraestructura y de la interfaz de usuario da lugar a un diseño mucho más limpio de cada capa. Capas aisladas son mucho menos costosas de mantener puesto que tienden a evolucionar a diferentes tasas de rapidez y respondiendo a diferentes necesidades. 
 La separación también ayuda al despliegue en sistemas distribuidos, permitiendo que diferentes capas se ubiquen en diferentes sitios físicos, servidores o clientes, de manera de minimizar las comunicaciones y optimizar el rendimiento. Siguiendo a Evans, se ha considerado el siguiente conjunto de capas:
